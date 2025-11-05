@@ -1,0 +1,128 @@
+nav{
+    background-color: coral;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin: 0 20px 0 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+
+nav ul li a:hover{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+}
+
+.hero-image {
+    background-image: url("https://cdn.pixabay.com/photo/2022/11/10/15/36/church-7583110_960_720.jpg");
+    height: 950px;
+    background-size: cover;
+    background-position: center;
+    margin-top: 10px;
+}
+.hero-text {
+    text-align: center;
+    position: relative;
+    top: 50%;
+    font-size: 50px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+    text-align: center;
+    background-color: coral;
+    padding: 10px;
+    margin-top: 80%;
+    border-radius: 20px;
+}
+#content {
+    background-color: burlywood;
+}
+
+/* About file*/
+main {
+    background-color: #f7f7f7;
+    padding: 20px;
+}
+.about-us h1, .about-us h3, .about-us h2 {
+    font-size: 24px;
+    color: coral;
+    border-bottom: 5px solid coral;
+    font-family: url("https<://ww.1001fonts.com/download/rustic-vintage-demo.zip");
+
+
+}
+.about-us ul{
+    padding: 16;
+    font-style: ;
+}
+
+.about-us p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.8;
+}
+
+/*Start of contact page styles*/
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.form{
+    flex: 1;
+    max-width: 400px;
+}
+.map{
+    flex: 1;
+}
+.map iframe{
+    width: 100%;
+    height: 250px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+input[type="text"], textarea{
+    width: 100%;
+    padding: 5px;
+}
+
+input[type="submit"]{
+    padding: 10px 20px;
+    background-color: rgb(10, 112, 246);
+    color: #f7f7f7;
+    cursor: pointer;
+    border: none;
+}
+
+.carousel-inner img {
+    width: 100%;
+    height: 95%;
+}
+
+.carousel-item img{
+    width: 100%;
+    height: 100%;
+}
